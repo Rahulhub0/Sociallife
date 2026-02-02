@@ -12,6 +12,7 @@ Welcome to my social & contact hub.
 
 📸 **Instagram**  
 👉 https://www.instagram.com/yadavrahul_05/
+https://www.instagram.com/h_rithik_11?igsh=OGh4N2YxbXV1c3Yw
 
 📱 **WhatsApp**  
 👉 https://wa.me/916371572697
